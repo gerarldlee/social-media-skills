@@ -1,0 +1,27 @@
+[
+  {
+    "action": "post.create",
+    "account": {
+      "handle": "@coppertea"
+    },
+    "dry_run": true,
+    "execution_mode": "manual_browser",
+    "params": {
+      "text": "Our winter menu is here. Explore the new seasonal teas in store.",
+      "media": []
+    }
+  },
+  {
+    "action": "reply.create",
+    "account": {
+      "handle": "@coppertea"
+    },
+    "dry_run": true,
+    "execution_mode": "manual_browser",
+    "params": {
+      "target_url": "https://x.com/examplecustomer/status/1234567890123456789",
+      "text": "Thanks for asking! Our team can help you find a tea you will enjoy.",
+      "interaction_evidence": "Illustrative parent URL only; obtain and verify the actual conversation before execution."
+    }
+  }
+]

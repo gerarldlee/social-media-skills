@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Ads Manager"
+  short_description: "Plan and manage X Ads"
+  default_prompt: "Use $x-ads-manager to prepare a dry-run plan for the specified X account and action."

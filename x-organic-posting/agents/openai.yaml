@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Organic Posting"
+  short_description: "Plan X posts and replies"
+  default_prompt: "Use $x-organic-posting to prepare a dry-run plan for the specified X account and action."

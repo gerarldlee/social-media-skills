@@ -1,0 +1,56 @@
+{
+  "note": "Illustrative local-only inputs. Null fields are unresolved blockers for execution; replace example identities and supply exact final values. Blank inspect targets require user scope.",
+  "requests": [
+    {
+      "action": "post.create",
+      "account": {
+        "handle": "@examplebrand"
+      },
+      "region": null,
+      "dry_run": true,
+      "execution_mode": "manual_browser",
+      "params": {
+        "intent": "local_draft",
+        "content": {
+          "brief": "Draft one useful product announcement with affiliation disclosed."
+        },
+        "media": [],
+        "publish_at": null,
+        "timezone": null,
+        "format": "video",
+        "visibility": null,
+        "disclosures": null
+      },
+      "limits": {
+        "max_observations": 20,
+        "max_submissions": 1,
+        "min_write_interval_seconds": 60
+      },
+      "ledger_root": null
+    },
+    {
+      "action": "post.inspect",
+      "account": {
+        "handle": "@examplebrand"
+      },
+      "region": null,
+      "dry_run": true,
+      "execution_mode": "manual_browser",
+      "params": {
+        "post_urls": [],
+        "as_of": null,
+        "observations": [
+          "visibility",
+          "scheduled_time"
+        ],
+        "source": null
+      },
+      "limits": {
+        "max_observations": 20,
+        "max_submissions": 1,
+        "min_write_interval_seconds": 60
+      },
+      "ledger_root": null
+    }
+  ]
+}

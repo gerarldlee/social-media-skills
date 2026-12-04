@@ -1,0 +1,81 @@
+{
+  "note": "Illustrative local-only inputs. Null fields are unresolved blockers for execution; replace example identities and supply exact final values. Blank inspect targets require user scope.",
+  "requests": [
+    {
+      "action": "ads.create",
+      "account": {
+        "handle": "@examplebrand",
+        "ads_account_id": "EXAMPLE-ADS-ID"
+      },
+      "region": null,
+      "dry_run": true,
+      "execution_mode": "manual_browser",
+      "params": {
+        "name": "Illustrative local plan",
+        "objective": "traffic",
+        "currency": "CAD",
+        "timezone": "America/Vancouver",
+        "funding_source_label": null,
+        "start_at": null,
+        "end_at": null,
+        "initial_state": "draft",
+        "budget": {
+          "level": "campaign",
+          "type": "lifetime",
+          "amount": "100.00",
+          "total_authorized_delivery_cap": "100.00",
+          "cap_control": null,
+          "aggregate_daily_exposure": null,
+          "remaining_allowance": null
+        },
+        "bid_strategy": null,
+        "targeting": null,
+        "placements": null,
+        "measurement": null,
+        "creatives": []
+      },
+      "limits": {
+        "max_observations": 20,
+        "max_submissions": 1,
+        "min_write_interval_seconds": 60
+      },
+      "ledger_root": null
+    },
+    {
+      "action": "ads.inspect",
+      "account": {
+        "handle": "@examplebrand",
+        "ads_account_id": "EXAMPLE-ADS-ID"
+      },
+      "region": null,
+      "dry_run": true,
+      "execution_mode": "manual_browser",
+      "params": {
+        "campaign_ids": [
+          "EXAMPLE-CAMPAIGN-ID"
+        ],
+        "date_range": {
+          "start": "2026-11-23",
+          "end": "2026-11-29",
+          "timezone": "America/Vancouver"
+        },
+        "currency": "CAD",
+        "metrics": [
+          "spend",
+          "impressions",
+          "clicks",
+          "conversions",
+          "revenue"
+        ],
+        "attribution": null,
+        "source": null
+      },
+      "limits": {
+        "max_observations": 20,
+        "max_submissions": 1,
+        "min_write_interval_seconds": 60
+      },
+      "ledger_root": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# TikTok organic posting
+
+1. In local preparation, inspect the supplied asset's playback, orientation, crop, captions, cover and audio rights. Verify current desktop format/length/size rules from official help or current permitted UI; do not hardcode remembered limits. Photo formats, music editing, disclosures and scheduling may differ by account, region and browser.
+2. Under the policy-approved method, confirm exact signed-in `@handle` and eligible TikTok Studio/web upload surface. An account mismatch blocks upload, even if names look similar. Check recent ledger activity and duplicate caption/media/schedule evidence.
+3. For a non-dry run with approved uploads, use the current Upload/Create control and exact approved asset. Preview full playback and cover, then enter approved caption/hashtags/mentions. Review visibility, comments and reuse permissions, disclosure labels and any product/link settings. Do not silently authorize Spark Ads or open Promote.
+4. Verify requested timing in the UI's displayed timezone. If schedule is unavailable, retain a local plan or use an explicitly approved alternative; never publish immediately or promise a later unattended login. A remote draft is a write and must not become a scheduled/public post.
+5. Compare final preview to approved content/media digest and settings. Commit only the approved draft/publish/schedule action. Capture post ID/URL or scheduled-entry identity, observed status/time, account and settings. Upload complete or a button click is insufficient evidence. Processing or review remains pending, not public.
+
+If upload or submit times out, stop and reconcile drafts, schedule and profile under the permitted method before retrying. Do not reupload merely because the public profile is empty; processing or a private/scheduled post may exist.

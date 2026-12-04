@@ -1,0 +1,22 @@
+{
+  "schema_version": "1",
+  "at": null,
+  "run_id": null,
+  "event_id": null,
+  "plan_id": null,
+  "operation_id": null,
+  "attempt_id": null,
+  "action": null,
+  "phase": "plan",
+  "account": {"handle": null, "user_id": null, "ads_account_id": null},
+  "target": null,
+  "dry_run": true,
+  "actor": "none",
+  "before": null,
+  "after": null,
+  "status": "planned",
+  "reason": null,
+  "approval": null,
+  "evidence": [],
+  "limits": null
+}

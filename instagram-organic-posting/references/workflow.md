@@ -1,0 +1,10 @@
+# Instagram organic posting
+
+1. Prepare exact media order, crop/aspect ratio, cover, caption, accessibility text, tags and disclosures locally. Verify current web rules for the requested format; do not infer Story/Reel features, music licensing or scheduling eligibility from mobile behavior. Carousel approval covers the whole order.
+2. Under the permitted method confirm `@handle` in Instagram web or the selected Instagram destination in Business Suite, plus any connected Page/business context. Check current scheduling support for that account/format. A similar handle or Facebook Page name is insufficient. Resolve missing date/timezone before scheduling.
+3. Only for an approved non-dry run, enter current Create/Post/Reel/Story composer as supported, anticipating autosave. Upload approved assets and preview order, crop, captions, cover and playback. Review destination checkboxes and disable default Facebook/Threads sharing unless explicitly approved. Never click Boost as part of organic posting.
+4. Review caption, alt text/captions, mentions, location, collaborator invitations, labels, audience and comment settings. If a required setting is unavailable, stop the affected operation instead of silently omitting it. Platform-required transformations or new defaults that materially change content/distribution require revised review.
+5. For scheduling, check the exact calendar date, displayed timezone and queued destination; no unsupported recurring publication. For draft intent, ensure the final button only saves the draft. Compare final preview to the approved material, then perform the single approved commit.
+6. Verify the post permalink/ID or scheduled-entry ID, exact Instagram account, format and observed visibility/scheduled time. Check Planner/content list for scheduled items rather than claiming public publication. A Reel still processing or a collaborator invitation awaiting acceptance is not completed public distribution.
+
+After timeout, reconcile the account's content/drafts/Planner before any retry. Never publish a second copy to compensate for uncertain scheduling or processing.
